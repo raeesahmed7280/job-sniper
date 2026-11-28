@@ -1164,6 +1164,47 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "04fa729d9a81f9d2": {
+   "first_seen": "2026-11-28T20:52:27+00:00",
+   "last_seen": "2026-11-28T20:52:27+00:00",
+   "source": "njp",
+   "title": "Stenotypist",
+   "url": "https://njp.gov.pk/jobs/10686",
+   "scale": "BPS-14",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
+  },
+  "b9c73c6611926b76": {
+   "first_seen": "2026-11-28T20:52:32+00:00",
+   "last_seen": "2026-11-28T20:52:32+00:00",
+   "source": "nadra",
+   "title": "Assistant Director (Monitoring & Reporting – Cyber Threat Intelligence)",
+   "url": "https://careers.nadra.gov.pk/JobListing/JobDetail?VacancyId=CfDJ8Ngr6qXmB2JIkqcNkUXcnSsLi7abAUG3mIgtj9PmH-8XrFmT_ivg-tEHi6t9ttO3SwFhPcq1fCxrnKQmZvpp03O3MPQ3U7XTNW-g80tYPXmWFrPoRH_1oKOjTqYhFStusg",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "6f1a180d88815b4b": {
+   "first_seen": "2026-11-28T20:52:37+00:00",
+   "last_seen": "2026-11-28T20:52:37+00:00",
+   "source": "nadra",
+   "title": "Deputy Assistant Director (Technical) - Quetta Region",
+   "url": "https://careers.nadra.gov.pk/JobListing/JobDetail?VacancyId=CfDJ8Ngr6qXmB2JIkqcNkUXcnSt3Q562ACf2L6dfSXKXV18tjDERPjD8s2pu3X5m9I2vrOcpHLXp1mw0XMrCag1QMnpXvxpgy-y2WxGvnYGwYLATL-4SLir7od4cP_WvGby7xA",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "9a39f4ca0ba83784": {
+   "first_seen": "2026-11-28T20:52:41+00:00",
+   "last_seen": "2026-11-28T20:52:41+00:00",
+   "source": "nadra",
+   "title": "Naib Qasid - Karachi Region",
+   "url": "https://careers.nadra.gov.pk/JobListing/JobDetail?VacancyId=CfDJ8Ngr6qXmB2JIkqcNkUXcnStwHzmj1lWFbxzaSuQNMp-3SHymAfRtb2dAgt_ZRGQZwDGmqqm_GqyyKR4wHqOJ46C2cGMP4cCAUJrsZDGeBdsqU0njvPRmNPMS7jkw1Aaf0w",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -1186,6 +1227,11 @@
    "source": "njp",
    "title": "Assistant",
    "first_seen": "2026-11-24T00:44:08+00:00"
+  },
+  "e3bb7e7eb74358e5": {
+   "source": "njp",
+   "title": "Stenotypist",
+   "first_seen": "2026-11-28T20:52:41+00:00"
   }
  },
  "fingerprints": {
@@ -1560,6 +1606,18 @@
   "d42bfd75e613c22e": {
    "source": "nadra",
    "title": "Deputy Assistant Director (Database Administrator)"
+  },
+  "9209414401b57e81": {
+   "source": "njp",
+   "title": "Stenotypist"
+  },
+  "c87b8bb81caa1c86": {
+   "source": "nadra",
+   "title": "Assistant Director (Monitoring & Reporting – Cyber Threat Intelligence)"
+  },
+  "cdc013292a1bc33e": {
+   "source": "nadra",
+   "title": "Deputy Assistant Director (Technical) - Quetta Region"
   }
  }
 }
