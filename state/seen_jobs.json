@@ -1205,6 +1205,57 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "92f6e8413e1a887b": {
+   "first_seen": "2026-11-29T21:16:02+00:00",
+   "last_seen": "2026-11-29T21:16:02+00:00",
+   "source": "nts",
+   "title": "CAREER OPPORTUNITIES (QUAID-E-AZAM THERMAL POWER (PVT) LIMITED)",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDA1",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "8b2915df5aa34483": {
+   "first_seen": "2026-11-29T21:16:06+00:00",
+   "last_seen": "2026-11-29T21:16:06+00:00",
+   "source": "nts",
+   "title": "Ministry of Information and Broadcasting- Digital Communication Department NIMAR, Screening Test - I",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDI3",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "3131c833b54b3387": {
+   "first_seen": "2026-11-29T21:16:09+00:00",
+   "last_seen": "2026-11-29T21:16:09+00:00",
+   "source": "nadra",
+   "title": "Deputy Assistant Director (Office-in-Charge) - Karachi Region",
+   "url": "https://careers.nadra.gov.pk/JobListing/JobDetail?VacancyId=CfDJ8Ngr6qXmB2JIkqcNkUXcnStwEW9OG4q7UCueziK6BnqdjR4zD1uRt9wE7_TjoPqU5xgyM3a6A_YpOaj-VaFFM4yXot3WPhP_rmRo855BB20ldF8sBmwib1yeTiIlgXCZGQ",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "458f2f4d4d77c60c": {
+   "first_seen": "2026-11-29T21:16:13+00:00",
+   "last_seen": "2026-11-29T21:16:13+00:00",
+   "source": "nadra",
+   "title": "Junior Executive (Data Entry Operator) - Karachi Region",
+   "url": "https://careers.nadra.gov.pk/JobListing/JobDetail?VacancyId=CfDJ8Ngr6qXmB2JIkqcNkUXcnSu0ZF56PmhijrV6Btu9YcYq5Ugkax7I5CF3T0Nj8cshMvCEaN09KPMZsb4SALsKy6pFIVC2BnHYP8Xgu5HxXLse-247DBz32fvglQkI11K6aw",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "ffc53da42f79a25d": {
+   "first_seen": "2026-11-29T21:16:17+00:00",
+   "last_seen": "2026-11-29T21:16:17+00:00",
+   "source": "blnjobs",
+   "title": "Special Judge Anti-Corruption Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/special-judge-anti-corruption-balochistan-jobs-2026/",
+   "deadline": "2026-12-15",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -1618,6 +1669,26 @@
   "cdc013292a1bc33e": {
    "source": "nadra",
    "title": "Deputy Assistant Director (Technical) - Quetta Region"
+  },
+  "a35506a321a79bc4": {
+   "source": "nts",
+   "title": "CAREER OPPORTUNITIES (QUAID-E-AZAM THERMAL POWER (PVT) LIMITED)"
+  },
+  "c1f59e1e598a46ce": {
+   "source": "nts",
+   "title": "Ministry of Information and Broadcasting- Digital Communication Department NIMAR, Screening Test - I"
+  },
+  "fb388452e98fc982": {
+   "source": "nadra",
+   "title": "Deputy Assistant Director (Office-in-Charge) - Karachi Region"
+  },
+  "bf390417ab8d95c4": {
+   "source": "nadra",
+   "title": "Junior Executive (Data Entry Operator) - Karachi Region"
+  },
+  "cefaee55a6c8f5a2": {
+   "source": "blnjobs",
+   "title": "Special Judge Anti-Corruption Balochistan Jobs 2026"
   }
  }
 }
