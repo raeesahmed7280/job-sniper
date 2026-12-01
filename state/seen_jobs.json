@@ -1256,6 +1256,111 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "ba4b879d0ece1dc6": {
+   "first_seen": "2026-12-01T03:42:50+00:00",
+   "last_seen": "2026-12-01T03:42:50+00:00",
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026 (pages 4-6)",
+   "url": "https://blnjobs.com/fpsc-balochistan-quota-jobs-2026/",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
+  },
+  "b9d43b9f37865053": {
+   "first_seen": "2026-12-01T03:43:20+00:00",
+   "last_seen": "2026-12-01T03:43:20+00:00",
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026 (pages 1-3)",
+   "url": "https://blnjobs.com/fpsc-balochistan-quota-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "da7a74163ec30b67": {
+   "first_seen": "2026-12-01T03:43:30+00:00",
+   "last_seen": "2026-12-01T03:43:30+00:00",
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026 (pages 7-9)",
+   "url": "https://blnjobs.com/fpsc-balochistan-quota-jobs-2026/",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
+  },
+  "8ac1289870ccb44f": {
+   "first_seen": "2026-12-01T03:43:41+00:00",
+   "last_seen": "2026-12-01T03:43:41+00:00",
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026 (pages 10-12)",
+   "url": "https://blnjobs.com/fpsc-balochistan-quota-jobs-2026/",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
+  },
+  "af50aa3ad4bc2668": {
+   "first_seen": "2026-12-01T03:43:44+00:00",
+   "last_seen": "2026-12-01T03:43:44+00:00",
+   "source": "blnjobs",
+   "title": "District Council Hub Jobs 2026",
+   "url": "https://blnjobs.com/district-council-hub-jobs-2026/",
+   "deadline": "2026-12-14",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "22889b0630d6cff2": {
+   "first_seen": "2026-12-01T03:43:48+00:00",
+   "last_seen": "2026-12-01T03:43:48+00:00",
+   "source": "blnjobs",
+   "title": "Municipal Corporation MC Chaman Jobs 2026",
+   "url": "https://blnjobs.com/municipal-corporation-mc-chaman-jobs-2026/",
+   "deadline": "2026-12-15",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "c6f83f610b7b5b2c": {
+   "first_seen": "2026-12-01T03:43:52+00:00",
+   "last_seen": "2026-12-01T03:43:52+00:00",
+   "source": "blnjobs",
+   "title": "University of Loralai UOL Jobs 2026",
+   "url": "https://blnjobs.com/university-of-loralai-uol-jobs-2026/",
+   "deadline": "2026-12-15",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "b726ac95957e283e": {
+   "first_seen": "2026-12-01T03:43:55+00:00",
+   "last_seen": "2026-12-01T03:43:55+00:00",
+   "source": "blnjobs",
+   "title": "District and Session Court Chaman Jobs 2026",
+   "url": "https://blnjobs.com/district-and-session-court-chaman-jobs-2026-3/",
+   "deadline": "2026-12-11",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "d6ff79d733d8e20a": {
+   "first_seen": "2026-12-01T03:43:58+00:00",
+   "last_seen": "2026-12-01T03:43:58+00:00",
+   "source": "blnjobs",
+   "title": "District Council Moosa Khail Jobs 2026",
+   "url": "https://blnjobs.com/district-council-moosa-khail-jobs-2026/",
+   "deadline": "2026-12-10",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "d2b4e38ae5d1b94a": {
+   "first_seen": "2026-12-01T03:44:01+00:00",
+   "last_seen": "2026-12-01T03:44:01+00:00",
+   "source": "blnjobs",
+   "title": "National University of Modern Languages NUML Quetta Campus Jobs 2026",
+   "url": "https://blnjobs.com/national-university-of-modern-languages-numl-quetta-campus-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -1283,6 +1388,16 @@
    "source": "njp",
    "title": "Stenotypist",
    "first_seen": "2026-11-28T20:52:41+00:00"
+  },
+  "eef02f2794deb53a": {
+   "source": "blnjobs",
+   "title": "PREVENTIVE OFFICER",
+   "first_seen": "2026-12-01T03:44:01+00:00"
+  },
+  "356917e35e8b5c99": {
+   "source": "blnjobs",
+   "title": "Assistant Private Secretary",
+   "first_seen": "2026-12-01T03:44:01+00:00"
   }
  },
  "fingerprints": {
@@ -1689,6 +1804,46 @@
   "cefaee55a6c8f5a2": {
    "source": "blnjobs",
    "title": "Special Judge Anti-Corruption Balochistan Jobs 2026"
+  },
+  "cb112ff92df0adf4": {
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026 (pages 4-6)"
+  },
+  "83468dbf17189d31": {
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026 (pages 1-3)"
+  },
+  "834942dd814163d4": {
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026 (pages 7-9)"
+  },
+  "b8896743c312504d": {
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026 (pages 10-12)"
+  },
+  "c7feee15aeb0c1ea": {
+   "source": "blnjobs",
+   "title": "District Council Hub Jobs 2026"
+  },
+  "c3feae31b890d5aa": {
+   "source": "blnjobs",
+   "title": "Municipal Corporation MC Chaman Jobs 2026"
+  },
+  "92feae50a858f1ea": {
+   "source": "blnjobs",
+   "title": "University of Loralai UOL Jobs 2026"
+  },
+  "d2faee71be90d1a2": {
+   "source": "blnjobs",
+   "title": "District and Session Court Chaman Jobs 2026"
+  },
+  "8ffeae55ac10f1aa": {
+   "source": "blnjobs",
+   "title": "District Council Moosa Khail Jobs 2026"
+  },
+  "9e7f27365b70229f": {
+   "source": "blnjobs",
+   "title": "National University of Modern Languages NUML Quetta Campus Jobs 2026"
   }
  }
 }
