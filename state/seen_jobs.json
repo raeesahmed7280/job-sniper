@@ -1361,6 +1361,56 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "aa830836f1439062": {
+   "first_seen": "2026-12-02T11:40:52+00:00",
+   "last_seen": "2026-12-02T11:40:52+00:00",
+   "source": "blnjobs",
+   "title": "District Council Sorab Jobs 2026",
+   "url": "https://blnjobs.com/district-council-sorab-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "feee812bc24e756f": {
+   "first_seen": "2026-12-02T11:40:54+00:00",
+   "last_seen": "2026-12-02T11:40:54+00:00",
+   "source": "blnjobs",
+   "title": "Union Council Sakran Hub Jobs 2026",
+   "url": "https://blnjobs.com/union-council-sakran-hub-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "f8f1abaec77bccaf": {
+   "first_seen": "2026-12-02T11:40:57+00:00",
+   "last_seen": "2026-12-02T11:40:57+00:00",
+   "source": "blnjobs",
+   "title": "Airport Security Force ASF Jobs 2026",
+   "url": "https://blnjobs.com/airport-security-force-asf-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "ad42d16254be61d3": {
+   "first_seen": "2026-12-02T11:41:00+00:00",
+   "last_seen": "2026-12-02T11:41:00+00:00",
+   "source": "blnjobs",
+   "title": "Election Commission Of Pakistan ECP Jobs 2026",
+   "url": "https://blnjobs.com/election-commission-of-pakistan-ecp-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "82a731bc2ffaacab": {
+   "first_seen": "2026-12-02T11:41:06+00:00",
+   "last_seen": "2026-12-02T11:41:06+00:00",
+   "source": "blnjobs",
+   "title": "Mir Chakar Khan Rind University MCKRU Sibi Jobs 2026",
+   "url": "https://blnjobs.com/mir-chakar-khan-rind-university-mckru-sibi-jobs-2026-2/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -1844,6 +1894,26 @@
   "9e7f27365b70229f": {
    "source": "blnjobs",
    "title": "National University of Modern Languages NUML Quetta Campus Jobs 2026"
+  },
+  "022625ee576efe6f": {
+   "source": "blnjobs",
+   "title": "District Council Sorab Jobs 2026"
+  },
+  "8ed677bd243932de": {
+   "source": "blnjobs",
+   "title": "Union Council Sakran Hub Jobs 2026"
+  },
+  "cdd2bd7fbbc49f6e": {
+   "source": "blnjobs",
+   "title": "Airport Security Force ASF Jobs 2026"
+  },
+  "b995046975bb9690": {
+   "source": "blnjobs",
+   "title": "Election Commission Of Pakistan ECP Jobs 2026"
+  },
+  "efec01682a799271": {
+   "source": "blnjobs",
+   "title": "Mir Chakar Khan Rind University MCKRU Sibi Jobs 2026"
   }
  }
 }
