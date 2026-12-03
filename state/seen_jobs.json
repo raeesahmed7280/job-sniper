@@ -1411,6 +1411,39 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "c404ad25e1e981d6": {
+   "first_seen": "2026-12-03T15:44:39+00:00",
+   "last_seen": "2026-12-03T15:44:39+00:00",
+   "source": "blnjobs",
+   "title": "Girls Inter College Essai Panjgur Jobs 2026",
+   "url": "https://blnjobs.com/girls-inter-college-essai-panjgur-jobs-2026/",
+   "deadline": "2026-12-10",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "d3e457479637a5bd": {
+   "first_seen": "2026-12-03T15:44:47+00:00",
+   "last_seen": "2026-12-03T15:44:47+00:00",
+   "source": "blnjobs",
+   "title": "Health Department Chaman Jobs 2026",
+   "url": "https://blnjobs.com/health-department-chaman-jobs-2026/",
+   "deadline": "2026-12-10",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "e05dca80930f0025": {
+   "first_seen": "2026-12-03T15:44:52+00:00",
+   "last_seen": "2026-12-03T15:44:52+00:00",
+   "source": "blnjobs",
+   "title": "Municipal Committee MC Dera Allah Yar Jobs 2026",
+   "url": "https://blnjobs.com/municipal-committee-mc-dera-allah-yar-jobs-2026/",
+   "deadline": "2026-12-18",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -1914,6 +1947,18 @@
   "efec01682a799271": {
    "source": "blnjobs",
    "title": "Mir Chakar Khan Rind University MCKRU Sibi Jobs 2026"
+  },
+  "9afece11ac88d5aa": {
+   "source": "blnjobs",
+   "title": "Girls Inter College Essai Panjgur Jobs 2026"
+  },
+  "13feee71be10d5aa": {
+   "source": "blnjobs",
+   "title": "Health Department Chaman Jobs 2026"
+  },
+  "17fe4e302cb091ae": {
+   "source": "blnjobs",
+   "title": "Municipal Committee MC Dera Allah Yar Jobs 2026"
   }
  }
 }
