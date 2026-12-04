@@ -1444,6 +1444,47 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "055edfb461bf6231": {
+   "first_seen": "2026-12-04T21:29:16+00:00",
+   "last_seen": "2026-12-04T21:29:16+00:00",
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, HEALTH & POPULATION DEPARTMENT (JOB OPPORTUNITIES AT BIOMEDICAL EQUIPMENT RESOURCE CENTRE (BERC) AND ITS ALLIED WORKSHOPS)",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDM3",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "e6d864814238b7e4": {
+   "first_seen": "2026-12-04T21:29:19+00:00",
+   "last_seen": "2026-12-04T21:29:19+00:00",
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026",
+   "url": "https://blnjobs.com/fpsc-balochistan-quota-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "311d93bf3c33dc8b": {
+   "first_seen": "2026-12-04T21:29:22+00:00",
+   "last_seen": "2026-12-04T21:29:22+00:00",
+   "source": "blnjobs",
+   "title": "Special Judge Anti-Corruption Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/special-judge-anti-corruption-balochistan-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "5fd054312c979a60": {
+   "first_seen": "2026-12-04T21:29:26+00:00",
+   "last_seen": "2026-12-04T21:29:26+00:00",
+   "source": "blnjobs",
+   "title": "Northern Bypass Road Loralai Project Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/northern-bypass-road-loralai-project-balochistan-jobs-2026/",
+   "deadline": "2026-12-18",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -1959,6 +2000,22 @@
   "17fe4e302cb091ae": {
    "source": "blnjobs",
    "title": "Municipal Committee MC Dera Allah Yar Jobs 2026"
+  },
+  "332bab24ea22eb2e": {
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, HEALTH & POPULATION DEPARTMENT (JOB OPPORTUNITIES AT BIOMEDICAL EQUIP"
+  },
+  "086fb352be7c581a": {
+   "source": "blnjobs",
+   "title": "FPSC Balochistan Quota Jobs 2026"
+  },
+  "1c7bc23527e9e439": {
+   "source": "blnjobs",
+   "title": "Special Judge Anti-Corruption Balochistan Jobs 2026"
+  },
+  "dcfeaa3b1e208166": {
+   "source": "blnjobs",
+   "title": "Northern Bypass Road Loralai Project Balochistan Jobs 2026"
   }
  }
 }
