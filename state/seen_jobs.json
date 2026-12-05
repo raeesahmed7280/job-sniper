@@ -1485,6 +1485,50 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "48cd7e88a38d43f9": {
+   "first_seen": "2026-12-05T21:14:40+00:00",
+   "last_seen": "2026-12-05T21:14:40+00:00",
+   "source": "blnjobs",
+   "title": "FBR Custom Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/fbr-custom-balochistan-jobs-2026/",
+   "deadline": "2026-12-18",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "bba458a93b602621": {
+   "first_seen": "2026-12-05T21:14:48+00:00",
+   "last_seen": "2026-12-05T21:14:48+00:00",
+   "source": "blnjobs",
+   "title": "Directorate of Youth Affairs Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/directorate-of-youth-affairs-balochistan-jobs-2026/",
+   "deadline": "2026-12-18",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "4df9546c582edf9b": {
+   "first_seen": "2026-12-05T21:14:52+00:00",
+   "last_seen": "2026-12-05T21:14:52+00:00",
+   "source": "blnjobs",
+   "title": "District Council Panjgur Jobs 2026",
+   "url": "https://blnjobs.com/district-council-panjgur-jobs-2026-2/",
+   "deadline": "2026-12-18",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "2b8c47765ed7b6a6": {
+   "first_seen": "2026-12-05T21:14:56+00:00",
+   "last_seen": "2026-12-05T21:14:56+00:00",
+   "source": "blnjobs",
+   "title": "Health Department Dera Bugti Jobs 2026",
+   "url": "https://blnjobs.com/health-department-dera-bugti-jobs-2026-2/",
+   "deadline": "2026-12-09",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2016,6 +2060,22 @@
   "dcfeaa3b1e208166": {
    "source": "blnjobs",
    "title": "Northern Bypass Road Loralai Project Balochistan Jobs 2026"
+  },
+  "dffaae712e805122": {
+   "source": "blnjobs",
+   "title": "FBR Custom Balochistan Jobs 2026"
+  },
+  "dffa6e313e94d567": {
+   "source": "blnjobs",
+   "title": "Directorate of Youth Affairs Balochistan Jobs 2026"
+  },
+  "dffeae712690d16a": {
+   "source": "blnjobs",
+   "title": "District Council Panjgur Jobs 2026"
+  },
+  "dffaee753c8071ab": {
+   "source": "blnjobs",
+   "title": "Health Department Dera Bugti Jobs 2026"
   }
  }
 }
