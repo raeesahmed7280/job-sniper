@@ -1529,6 +1529,48 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "48a17b00b9d1606f": {
+   "first_seen": "2026-12-06T21:10:47+00:00",
+   "last_seen": "2026-12-06T21:10:47+00:00",
+   "source": "blnjobs",
+   "title": "Govt Organization Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/govt-organization-balochistan-jobs-2026/",
+   "deadline": "2026-12-18",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "bda67071a9801397": {
+   "first_seen": "2026-12-06T21:10:51+00:00",
+   "last_seen": "2026-12-06T21:10:51+00:00",
+   "source": "blnjobs",
+   "title": "District and Session Judge Kharan Jobs 2026",
+   "url": "https://blnjobs.com/district-and-session-judge-kharan-jobs-2026/",
+   "deadline": "2027-01-16",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "751ae4953da944f0": {
+   "first_seen": "2026-12-06T21:10:54+00:00",
+   "last_seen": "2026-12-06T21:10:54+00:00",
+   "source": "blnjobs",
+   "title": "Health Department Chaman Jobs 2026",
+   "url": "https://blnjobs.com/health-department-chaman-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "017a3b5e5a52ea3a": {
+   "first_seen": "2026-12-06T21:10:56+00:00",
+   "last_seen": "2026-12-06T21:10:56+00:00",
+   "source": "blnjobs",
+   "title": "Municipal Committee MC Dera Allah Yar Jobs 2026",
+   "url": "https://blnjobs.com/municipal-committee-mc-dera-allah-yar-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2076,6 +2118,22 @@
   "dffaee753c8071ab": {
    "source": "blnjobs",
    "title": "Health Department Dera Bugti Jobs 2026"
+  },
+  "dffeee11b690d063": {
+   "source": "blnjobs",
+   "title": "Govt Organization Balochistan Jobs 2026"
+  },
+  "defeae50be90d1aa": {
+   "source": "blnjobs",
+   "title": "District and Session Judge Kharan Jobs 2026"
+  },
+  "17865de198de7f35": {
+   "source": "blnjobs",
+   "title": "Health Department Chaman Jobs 2026"
+  },
+  "73f658400fbeb51d": {
+   "source": "blnjobs",
+   "title": "Municipal Committee MC Dera Allah Yar Jobs 2026"
   }
  }
 }
