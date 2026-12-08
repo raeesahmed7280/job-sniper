@@ -1571,6 +1571,16 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "a28ad543e701f438": {
+   "first_seen": "2026-12-08T02:53:08+00:00",
+   "last_seen": "2026-12-08T02:53:08+00:00",
+   "source": "blnjobs",
+   "title": "PO Box No 34 GPO Turbat Jobs 2026",
+   "url": "https://blnjobs.com/po-box-no-34-gpo-turbat-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2134,6 +2144,10 @@
   "73f658400fbeb51d": {
    "source": "blnjobs",
    "title": "Municipal Committee MC Dera Allah Yar Jobs 2026"
+  },
+  "26c20160264b7df8": {
+   "source": "blnjobs",
+   "title": "PO Box No 34 GPO Turbat Jobs 2026"
   }
  }
 }
