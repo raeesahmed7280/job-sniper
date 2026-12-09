@@ -1581,6 +1581,28 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "23bcd51e72dc7d3d": {
+   "first_seen": "2026-12-09T00:00:12+00:00",
+   "last_seen": "2026-12-09T00:00:12+00:00",
+   "source": "baljobs",
+   "title": "Driver (ڈرائیور) Directorate General IT Balochistan Government Last Date Dec 22, 2026 Type Permanent Grade BPS-4 Total Positions 1 Experience required (in years) 0 Advertisement No",
+   "url": "https://jobportal.sit.gob.pk/public/jobs_list",
+   "deadline": "2026-12-07",
+   "eligible": false,
+   "notified": false,
+   "filtered": "deadline passed"
+  },
+  "8d0d6aa366b8d8e8": {
+   "first_seen": "2026-12-09T00:00:13+00:00",
+   "last_seen": "2026-12-09T00:00:13+00:00",
+   "source": "blnjobs",
+   "title": "Sports Department Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/sports-department-balochistan-jobs-2026/",
+   "deadline": "2026-08-21",
+   "eligible": false,
+   "notified": false,
+   "filtered": "deadline passed"
   }
  },
  "posts": {
@@ -2148,6 +2170,14 @@
   "26c20160264b7df8": {
    "source": "blnjobs",
    "title": "PO Box No 34 GPO Turbat Jobs 2026"
+  },
+  "6a26a8e64ae124e6": {
+   "source": "baljobs",
+   "title": "Driver (ڈرائیور) Directorate General IT Balochistan Government Last Date Dec 22, 2026 Type Permanent Grade BPS-4 Total P"
+  },
+  "9ff60e51beb8d5ae": {
+   "source": "blnjobs",
+   "title": "Sports Department Balochistan Jobs 2026"
   }
  }
 }
