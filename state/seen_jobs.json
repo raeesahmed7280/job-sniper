@@ -1603,6 +1603,47 @@
    "eligible": false,
    "notified": false,
    "filtered": "deadline passed"
+  },
+  "96b0b07e0cf5b566": {
+   "first_seen": "2026-12-10T04:03:34+00:00",
+   "last_seen": "2026-12-10T04:03:34+00:00",
+   "source": "njp",
+   "title": "Stenotypist",
+   "url": "https://njp.gov.pk/jobs/10686",
+   "scale": "BPS-14",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "79417bf5d0cc71ab": {
+   "first_seen": "2026-12-10T04:03:40+00:00",
+   "last_seen": "2026-12-10T04:03:40+00:00",
+   "source": "bpsc",
+   "title": "Advertisement no 2026-10. (pages 1-3)",
+   "url": "https://bpsc.gob.pk/BPSC/pages?jobs",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "6745b5b845a5e51f": {
+   "first_seen": "2026-12-10T04:04:13+00:00",
+   "last_seen": "2026-12-10T04:04:13+00:00",
+   "source": "bpsc",
+   "title": "Advertisement no 2026-10. (pages 4-6)",
+   "url": "https://bpsc.gob.pk/BPSC/pages?jobs",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "8d865d54a0489665": {
+   "first_seen": "2026-12-10T04:04:30+00:00",
+   "last_seen": "2026-12-10T04:04:30+00:00",
+   "source": "njp",
+   "title": "Manager Strategy and Partnerships",
+   "url": "https://njp.gov.pk/jobs/10678",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2178,6 +2219,22 @@
   "9ff60e51beb8d5ae": {
    "source": "blnjobs",
    "title": "Sports Department Balochistan Jobs 2026"
+  },
+  "dc1a6a2710235d88": {
+   "source": "njp",
+   "title": "Stenotypist"
+  },
+  "7053204bb8badd44": {
+   "source": "bpsc",
+   "title": "Advertisement no 2026-10. (pages 1-3)"
+  },
+  "3257206be8bbee4c": {
+   "source": "bpsc",
+   "title": "Advertisement no 2026-10. (pages 4-6)"
+  },
+  "42f11fcbe34c7087": {
+   "source": "njp",
+   "title": "Manager Strategy and Partnerships"
   }
  }
 }
