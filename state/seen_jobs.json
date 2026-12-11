@@ -1644,6 +1644,17 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "ecff78afd31012e2": {
+   "first_seen": "2026-12-11T06:30:57+00:00",
+   "last_seen": "2026-12-11T06:30:57+00:00",
+   "source": "njp",
+   "title": "DEO (Data Entry Operator)",
+   "url": "https://njp.gov.pk/jobs/10771",
+   "scale": "BPS-14",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2235,6 +2246,10 @@
   "42f11fcbe34c7087": {
    "source": "njp",
    "title": "Manager Strategy and Partnerships"
+  },
+  "e31759942ba12d30": {
+   "source": "njp",
+   "title": "DEO (Data Entry Operator)"
   }
  }
 }
