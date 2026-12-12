@@ -1655,6 +1655,39 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "42e6ef2610b78871": {
+   "first_seen": "2026-12-12T06:27:45+00:00",
+   "last_seen": "2026-12-12T06:27:45+00:00",
+   "source": "njp",
+   "title": "Stenotypist",
+   "url": "https://njp.gov.pk/jobs/10770",
+   "scale": "BPS-14",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "9e3701f1c63d4664": {
+   "first_seen": "2026-12-12T06:27:53+00:00",
+   "last_seen": "2026-12-12T06:27:53+00:00",
+   "source": "njp",
+   "title": "Stenotypist",
+   "url": "https://njp.gov.pk/jobs/10769",
+   "scale": "BPS-14",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "04d5c60e4e7f524f": {
+   "first_seen": "2026-12-12T06:27:56+00:00",
+   "last_seen": "2026-12-12T06:27:56+00:00",
+   "source": "njp",
+   "title": "Stenotypist",
+   "url": "https://njp.gov.pk/jobs/10792",
+   "scale": "BPS-14",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -1692,6 +1725,11 @@
    "source": "blnjobs",
    "title": "Assistant Private Secretary",
    "first_seen": "2026-12-01T03:44:01+00:00"
+  },
+  "7b26ab1f565cd42c": {
+   "source": "njp",
+   "title": "Stenotypist",
+   "first_seen": "2026-12-12T06:27:56+00:00"
   }
  },
  "fingerprints": {
@@ -2250,6 +2288,18 @@
   "e31759942ba12d30": {
    "source": "njp",
    "title": "DEO (Data Entry Operator)"
+  },
+  "d27e6e060bd06f31": {
+   "source": "njp",
+   "title": "Stenotypist"
+  },
+  "834f19976bb47d31": {
+   "source": "njp",
+   "title": "Stenotypist"
+  },
+  "55945a8612067d8c": {
+   "source": "njp",
+   "title": "Stenotypist"
   }
  }
 }
