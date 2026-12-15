@@ -1808,6 +1808,113 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "5dba2d0e867f65d0": {
+   "first_seen": "2026-12-15T10:40:50+00:00",
+   "last_seen": "2026-12-15T10:40:50+00:00",
+   "source": "njp",
+   "title": "Stenotypist",
+   "url": "https://njp.gov.pk/jobs/10800",
+   "scale": "BPS-14",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "ddc8d109d8a342fe": {
+   "first_seen": "2026-12-15T10:40:54+00:00",
+   "last_seen": "2026-12-15T10:40:54+00:00",
+   "source": "njp",
+   "title": "DEO (Data Entry Operator)",
+   "url": "https://njp.gov.pk/jobs/10801",
+   "scale": "BPS-14",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "5458a747b173857c": {
+   "first_seen": "2026-12-15T10:40:56+00:00",
+   "last_seen": "2026-12-15T10:40:56+00:00",
+   "source": "blnjobs",
+   "title": "FBR Custom Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/fbr-custom-balochistan-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "a8e2e276692bdc4c": {
+   "first_seen": "2026-12-15T10:40:59+00:00",
+   "last_seen": "2026-12-15T10:40:59+00:00",
+   "source": "blnjobs",
+   "title": "Directorate of Youth Affairs Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/directorate-of-youth-affairs-balochistan-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "2b06a4e197e15c90": {
+   "first_seen": "2026-12-15T10:41:02+00:00",
+   "last_seen": "2026-12-15T10:41:02+00:00",
+   "source": "blnjobs",
+   "title": "Northern Bypass Road Loralai Project Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/northern-bypass-road-loralai-project-balochistan-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "4b9cbb6b4be62383": {
+   "first_seen": "2026-12-15T10:41:06+00:00",
+   "last_seen": "2026-12-15T10:41:06+00:00",
+   "source": "blnjobs",
+   "title": "Union Council UC Sherki Loni Duki Jobs 2026",
+   "url": "https://blnjobs.com/union-council-uc-sherki-loni-duki-jobs-2026/",
+   "deadline": "2026-12-28",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "5f6aec9afa7000d7": {
+   "first_seen": "2026-12-15T10:41:10+00:00",
+   "last_seen": "2026-12-15T10:41:10+00:00",
+   "source": "blnjobs",
+   "title": "PO Box 128 Dera Bugti Jobs 2026",
+   "url": "https://blnjobs.com/po-box-128-dera-bugti-jobs-2026/",
+   "deadline": "2026-12-24",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "690c9eaff7e213e0": {
+   "first_seen": "2026-12-15T10:41:14+00:00",
+   "last_seen": "2026-12-15T10:41:14+00:00",
+   "source": "blnjobs",
+   "title": "PO Box 35 Turbat Kech Jobs 2026",
+   "url": "https://blnjobs.com/po-box-35-turbat-kech-jobs-2026/",
+   "deadline": "2026-12-27",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "0337b664ef5481e1": {
+   "first_seen": "2026-12-15T10:41:18+00:00",
+   "last_seen": "2026-12-15T10:41:18+00:00",
+   "source": "blnjobs",
+   "title": "District and Session Judge Panjgur Jobs 2026",
+   "url": "https://blnjobs.com/district-and-session-judge-panjgur-jobs-2026/",
+   "deadline": "2026-12-22",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "ff6d1247134ddc83": {
+   "first_seen": "2026-12-15T10:41:22+00:00",
+   "last_seen": "2026-12-15T10:41:22+00:00",
+   "source": "blnjobs",
+   "title": "Union Council Nukkur Jobs 2026",
+   "url": "https://blnjobs.com/union-council-nukkur-jobs-2026/",
+   "deadline": "2026-12-28",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2464,6 +2571,46 @@
   "17d5d60687c2af58": {
    "source": "blnjobs",
    "title": "Sports Department Balochistan Jobs 2026"
+  },
+  "71936343cea6618a": {
+   "source": "njp",
+   "title": "Stenotypist"
+  },
+  "759238c4440c7b8c": {
+   "source": "njp",
+   "title": "DEO (Data Entry Operator)"
+  },
+  "c923805b779389cb": {
+   "source": "blnjobs",
+   "title": "FBR Custom Balochistan Jobs 2026"
+  },
+  "eb5f8bf2bf0a3e66": {
+   "source": "blnjobs",
+   "title": "Directorate of Youth Affairs Balochistan Jobs 2026"
+  },
+  "d4fc221b5fbcad01": {
+   "source": "blnjobs",
+   "title": "Northern Bypass Road Loralai Project Balochistan Jobs 2026"
+  },
+  "dfeaaf41749077fe": {
+   "source": "blnjobs",
+   "title": "Union Council UC Sherki Loni Duki Jobs 2026"
+  },
+  "57fcaf35240071a6": {
+   "source": "blnjobs",
+   "title": "PO Box 128 Dera Bugti Jobs 2026"
+  },
+  "d7f2ae11a41051a2": {
+   "source": "blnjobs",
+   "title": "PO Box 35 Turbat Kech Jobs 2026"
+  },
+  "dfeeae732c2051e6": {
+   "source": "blnjobs",
+   "title": "District and Session Judge Panjgur Jobs 2026"
+  },
+  "b7fefe777c10d5ee": {
+   "source": "blnjobs",
+   "title": "Union Council Nukkur Jobs 2026"
   }
  }
 }
