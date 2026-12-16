@@ -1915,6 +1915,17 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "4ef25dd0288db546": {
+   "first_seen": "2026-12-16T06:26:22+00:00",
+   "last_seen": "2026-12-16T06:26:22+00:00",
+   "source": "ots",
+   "title": "CENTRAL POWER PURCHASING AGENCY (CPPA)",
+   "url": "https://ots.org.pk/project-view.php?pview=535",
+   "deadline": "2026-12-14",
+   "eligible": false,
+   "notified": false,
+   "filtered": "deadline passed"
   }
  },
  "posts": {
@@ -2611,6 +2622,10 @@
   "b7fefe777c10d5ee": {
    "source": "blnjobs",
    "title": "Union Council Nukkur Jobs 2026"
+  },
+  "72336095004fcbd3": {
+   "source": "ots",
+   "title": "CENTRAL POWER PURCHASING AGENCY (CPPA)"
   }
  }
 }
