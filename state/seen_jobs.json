@@ -1926,6 +1926,58 @@
    "eligible": false,
    "notified": false,
    "filtered": "deadline passed"
+  },
+  "a10c85d14b04fe01": {
+   "first_seen": "2026-12-16T21:38:11+00:00",
+   "last_seen": "2026-12-16T21:38:11+00:00",
+   "source": "nts",
+   "title": "Graduate Assessment Test-GAT-General-I - 2027",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDQ5",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "824aef6df9789650": {
+   "first_seen": "2026-12-16T21:38:14+00:00",
+   "last_seen": "2026-12-16T21:38:14+00:00",
+   "source": "nts",
+   "title": "National Aptitude Test, NAT-I 2027",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDQ4",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "3927fa76cb085ea2": {
+   "first_seen": "2026-12-16T21:38:22+00:00",
+   "last_seen": "2026-12-16T21:38:22+00:00",
+   "source": "nts",
+   "title": "Security Papers Limited, SPL-Accounts Assistant",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDQy",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "a99ee590f27f331a": {
+   "first_seen": "2026-12-16T21:38:26+00:00",
+   "last_seen": "2026-12-16T21:38:26+00:00",
+   "source": "blnjobs",
+   "title": "Election Commission of Pakistan ECP Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/election-commission-of-pakistan-ecp-balochistan-jobs-2026/",
+   "deadline": "2026-12-31",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "96bb49419ddabdc0": {
+   "first_seen": "2026-12-16T21:38:30+00:00",
+   "last_seen": "2026-12-16T21:38:30+00:00",
+   "source": "blnjobs",
+   "title": "NGO Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/ngo-balochistan-jobs-2026-3/",
+   "deadline": "2026-12-24",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2626,6 +2678,26 @@
   "72336095004fcbd3": {
    "source": "ots",
    "title": "CENTRAL POWER PURCHASING AGENCY (CPPA)"
+  },
+  "c1fd9e124938e226": {
+   "source": "nts",
+   "title": "Graduate Assessment Test-GAT-General-I - 2027"
+  },
+  "c9fd1e17491ae624": {
+   "source": "nts",
+   "title": "National Aptitude Test, NAT-I 2027"
+  },
+  "d3fc9e07793a662f": {
+   "source": "nts",
+   "title": "Security Papers Limited, SPL-Accounts Assistant"
+  },
+  "4eb6bf36b088d5e2": {
+   "source": "blnjobs",
+   "title": "Election Commission of Pakistan ECP Balochistan Jobs 2026"
+  },
+  "dff4ef33bc28d566": {
+   "source": "blnjobs",
+   "title": "NGO Balochistan Jobs 2026"
   }
  }
 }
