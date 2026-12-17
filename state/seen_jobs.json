@@ -1978,6 +1978,17 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "b49ced929cebd928": {
+   "first_seen": "2026-12-17T18:23:06+00:00",
+   "last_seen": "2026-12-17T18:23:06+00:00",
+   "source": "blnjobs",
+   "title": "Cadet College Pishin Jobs 2026",
+   "url": "https://blnjobs.com/cadet-college-pishin-jobs-2026/",
+   "deadline": "2026-12-26",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2698,6 +2709,10 @@
   "dff4ef33bc28d566": {
    "source": "blnjobs",
    "title": "NGO Balochistan Jobs 2026"
+  },
+  "9eb6af12be08d127": {
+   "source": "blnjobs",
+   "title": "Cadet College Pishin Jobs 2026"
   }
  }
 }
