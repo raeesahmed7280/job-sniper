@@ -1989,6 +1989,16 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "0de999dc7ee752b4": {
+   "first_seen": "2026-12-18T18:10:41+00:00",
+   "last_seen": "2026-12-18T18:10:41+00:00",
+   "source": "nts",
+   "title": "Ministry of Information and Broadcasting- Digital Communication Department, Screening Test - II",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDQx",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2713,6 +2723,10 @@
   "9eb6af12be08d127": {
    "source": "blnjobs",
    "title": "Cadet College Pishin Jobs 2026"
+  },
+  "6848a6f3ab2fab82": {
+   "source": "nts",
+   "title": "Ministry of Information and Broadcasting- Digital Communication Department, Screening Test - II"
   }
  }
 }
