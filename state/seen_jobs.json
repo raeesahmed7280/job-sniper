@@ -1999,6 +1999,101 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "5c6c2cf04f775686": {
+   "first_seen": "2026-12-20T17:49:10+00:00",
+   "last_seen": "2026-12-20T17:49:10+00:00",
+   "source": "blnjobs",
+   "title": "Provincial Ombudsman Secretariat Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/provincial-ombudsman-secretariat-balochistan-jobs-2026-2/",
+   "deadline": "2027-01-01",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "534c3e0a4bf43e54": {
+   "first_seen": "2026-12-20T17:49:13+00:00",
+   "last_seen": "2026-12-20T17:49:13+00:00",
+   "source": "blnjobs",
+   "title": "Ayub Buledi Model Higher Secondary School Buleda Kech Jobs 2026",
+   "url": "https://blnjobs.com/ayub-buledi-model-higher-secondary-school-buleda-kech-jobs-2026/",
+   "deadline": "2026-12-31",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "1ba277732e428300": {
+   "first_seen": "2026-12-20T17:49:17+00:00",
+   "last_seen": "2026-12-20T17:49:17+00:00",
+   "source": "blnjobs",
+   "title": "Municipal Corporation MC Khuzdar Jobs 2026",
+   "url": "https://blnjobs.com/municipal-corporation-mc-khuzdar-jobs-2026-2/",
+   "deadline": "2026-12-28",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "056ff06812cbccf4": {
+   "first_seen": "2026-12-20T17:49:20+00:00",
+   "last_seen": "2026-12-20T17:49:20+00:00",
+   "source": "blnjobs",
+   "title": "Health Services Zhob Division Jobs 2026",
+   "url": "https://blnjobs.com/health-services-zhob-division-jobs-2026/",
+   "deadline": "2027-01-01",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "6c1cdbb051ba8e6d": {
+   "first_seen": "2026-12-20T17:49:24+00:00",
+   "last_seen": "2026-12-20T17:49:24+00:00",
+   "source": "blnjobs",
+   "title": "Jhalawan Medical College Khuzdar Jobs 2026",
+   "url": "https://blnjobs.com/jhalawan-medical-college-khuzdar-jobs-2026/",
+   "deadline": "2026-12-26",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "7f2273458bc90edb": {
+   "first_seen": "2026-12-20T17:49:27+00:00",
+   "last_seen": "2026-12-20T17:49:27+00:00",
+   "source": "blnjobs",
+   "title": "Union Council UC Sherki Loni Duki Jobs 2026",
+   "url": "https://blnjobs.com/union-council-uc-sherki-loni-duki-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "bc80708c4c6a5ea6": {
+   "first_seen": "2026-12-20T17:49:29+00:00",
+   "last_seen": "2026-12-20T17:49:29+00:00",
+   "source": "blnjobs",
+   "title": "PO Box 128 Dera Bugti Jobs 2026",
+   "url": "https://blnjobs.com/po-box-128-dera-bugti-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "8591b9d47b6997f3": {
+   "first_seen": "2026-12-20T17:49:32+00:00",
+   "last_seen": "2026-12-20T17:49:32+00:00",
+   "source": "blnjobs",
+   "title": "PO Box 35 Turbat Kech Jobs 2026",
+   "url": "https://blnjobs.com/po-box-35-turbat-kech-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "5319252c173c57ba": {
+   "first_seen": "2026-12-20T17:49:34+00:00",
+   "last_seen": "2026-12-20T17:49:34+00:00",
+   "source": "blnjobs",
+   "title": "District and Session Judge Panjgur Jobs 2026",
+   "url": "https://blnjobs.com/district-and-session-judge-panjgur-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2727,6 +2822,42 @@
   "6848a6f3ab2fab82": {
    "source": "nts",
    "title": "Ministry of Information and Broadcasting- Digital Communication Department, Screening Test - II"
+  },
+  "87beee749e10d4e3": {
+   "source": "blnjobs",
+   "title": "Provincial Ombudsman Secretariat Balochistan Jobs 2026"
+  },
+  "d3f66641be78922a": {
+   "source": "blnjobs",
+   "title": "Ayub Buledi Model Higher Secondary School Buleda Kech Jobs 2026"
+  },
+  "82f6ae79be10d5e6": {
+   "source": "blnjobs",
+   "title": "Municipal Corporation MC Khuzdar Jobs 2026"
+  },
+  "cef2ce51be10d1a6": {
+   "source": "blnjobs",
+   "title": "Health Services Zhob Division Jobs 2026"
+  },
+  "82f6ef77bc0255a7": {
+   "source": "blnjobs",
+   "title": "Jhalawan Medical College Khuzdar Jobs 2026"
+  },
+  "4d1075437c1537dd": {
+   "source": "blnjobs",
+   "title": "Union Council UC Sherki Loni Duki Jobs 2026"
+  },
+  "0351a4f64501581c": {
+   "source": "blnjobs",
+   "title": "PO Box 128 Dera Bugti Jobs 2026"
+  },
+  "56c26e14c838dc92": {
+   "source": "blnjobs",
+   "title": "PO Box 35 Turbat Kech Jobs 2026"
+  },
+  "bf065697d785bb52": {
+   "source": "blnjobs",
+   "title": "District and Session Judge Panjgur Jobs 2026"
   }
  }
 }
