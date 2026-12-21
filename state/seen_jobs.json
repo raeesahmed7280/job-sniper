@@ -2094,6 +2094,99 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "74a4aa69b8c3326a": {
+   "first_seen": "2026-12-21T21:34:10+00:00",
+   "last_seen": "2026-12-21T21:34:10+00:00",
+   "source": "blnjobs",
+   "title": "Quetta Institute of Medical Sciences QIMS Quetta Jobs 2026",
+   "url": "https://blnjobs.com/quetta-institute-of-medical-sciences-qims-quetta-jobs-2026-2/",
+   "deadline": "2026-12-24",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "1846297d6ec22527": {
+   "first_seen": "2026-12-21T21:34:28+00:00",
+   "last_seen": "2026-12-21T21:34:28+00:00",
+   "source": "blnjobs",
+   "title": "Balochistan Police Constable Driver Jobs 2027",
+   "url": "https://blnjobs.com/balochistan-police-constable-driver-jobs-2027/",
+   "deadline": "2027-01-20",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "827d93fa3236eb1b": {
+   "first_seen": "2026-12-21T21:34:32+00:00",
+   "last_seen": "2026-12-21T21:34:32+00:00",
+   "source": "blnjobs",
+   "title": "NSGBRM Hospital Mastung Jobs 2026",
+   "url": "https://blnjobs.com/nsgbrm-hospital-mastung-jobs-2026-2/",
+   "deadline": "2026-12-31",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "39b0d6408b2543f8": {
+   "first_seen": "2026-12-21T21:34:34+00:00",
+   "last_seen": "2026-12-21T21:34:34+00:00",
+   "source": "blnjobs",
+   "title": "Cadet College Pishin Jobs 2026",
+   "url": "https://blnjobs.com/cadet-college-pishin-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "ce41bc5fd37c89c8": {
+   "first_seen": "2026-12-21T21:34:37+00:00",
+   "last_seen": "2026-12-21T21:34:37+00:00",
+   "source": "blnjobs",
+   "title": "Health Services Zhob Division Jobs 2026",
+   "url": "https://blnjobs.com/health-services-zhob-division-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "7c6bd87b72aef117": {
+   "first_seen": "2026-12-21T21:34:40+00:00",
+   "last_seen": "2026-12-21T21:34:40+00:00",
+   "source": "blnjobs",
+   "title": "Jhalawan Medical College Khuzdar Jobs 2026",
+   "url": "https://blnjobs.com/jhalawan-medical-college-khuzdar-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "e01784a29a7a8b17": {
+   "first_seen": "2026-12-21T21:34:42+00:00",
+   "last_seen": "2026-12-21T21:34:42+00:00",
+   "source": "blnjobs",
+   "title": "Union Council Nukkur Jobs 2026",
+   "url": "https://blnjobs.com/union-council-nukkur-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "f5a4617751f789ce": {
+   "first_seen": "2026-12-21T21:34:45+00:00",
+   "last_seen": "2026-12-21T21:34:45+00:00",
+   "source": "blnjobs",
+   "title": "Mir Ghulam Qadir Bugti School of Excellence Dera Bugti Jobs 2026",
+   "url": "https://blnjobs.com/mir-ghulam-qadir-bugti-school-of-excellence-dera-bugti-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "1266cd78d5b2d390": {
+   "first_seen": "2026-12-21T21:34:47+00:00",
+   "last_seen": "2026-12-21T21:34:47+00:00",
+   "source": "blnjobs",
+   "title": "SBK Womens University Quetta jobs 2026",
+   "url": "https://blnjobs.com/sbk-womens-university-quetta-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2858,6 +2951,42 @@
   "bf065697d785bb52": {
    "source": "blnjobs",
    "title": "District and Session Judge Panjgur Jobs 2026"
+  },
+  "d6aacffedc98d1a2": {
+   "source": "blnjobs",
+   "title": "Quetta Institute of Medical Sciences QIMS Quetta Jobs 2026"
+  },
+  "c7beee40b67095a3": {
+   "source": "blnjobs",
+   "title": "Balochistan Police Constable Driver Jobs 2027"
+  },
+  "9ef62e23b65810a2": {
+   "source": "blnjobs",
+   "title": "NSGBRM Hospital Mastung Jobs 2026"
+  },
+  "343e75074ce2270f": {
+   "source": "blnjobs",
+   "title": "Cadet College Pishin Jobs 2026"
+  },
+  "0ed654555ea385a8": {
+   "source": "blnjobs",
+   "title": "Health Services Zhob Division Jobs 2026"
+  },
+  "23e4cb1f785b6609": {
+   "source": "blnjobs",
+   "title": "Jhalawan Medical College Khuzdar Jobs 2026"
+  },
+  "b2967137cd15b5d6": {
+   "source": "blnjobs",
+   "title": "Union Council Nukkur Jobs 2026"
+  },
+  "ec8832661ebb0ef1": {
+   "source": "blnjobs",
+   "title": "Mir Ghulam Qadir Bugti School of Excellence Dera Bugti Jobs 2026"
+  },
+  "cf445219170f5dc0": {
+   "source": "blnjobs",
+   "title": "SBK Womens University Quetta jobs 2026"
   }
  }
 }
