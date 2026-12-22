@@ -2187,6 +2187,76 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "a01cb221008fac53": {
+   "first_seen": "2026-12-22T19:55:43+00:00",
+   "last_seen": "2026-12-22T19:55:43+00:00",
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES AT PLANNING & IMPLEMENTATION WING (HEALTH & POPULATION DEPARTMENT)",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDUw",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "b6909a37922ebef5": {
+   "first_seen": "2026-12-22T19:55:47+00:00",
+   "last_seen": "2026-12-22T19:55:47+00:00",
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES at Corporate Finance Unit (HEALTH & POPULATION DEPARTMENT)",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDUx",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "157966451b784153": {
+   "first_seen": "2026-12-22T19:55:50+00:00",
+   "last_seen": "2026-12-22T19:55:50+00:00",
+   "source": "blnjobs",
+   "title": "Quetta Green Digital Corridor Safe City Jobs 2026",
+   "url": "https://blnjobs.com/quetta-green-digital-corridor-safe-city-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "dc71a4105ac724bf": {
+   "first_seen": "2026-12-22T19:55:52+00:00",
+   "last_seen": "2026-12-22T19:55:52+00:00",
+   "source": "blnjobs",
+   "title": "Union Council Thal Sohbatpur Jobs 2026",
+   "url": "https://blnjobs.com/union-council-thal-sohbatpur-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "6c9311ba776004c4": {
+   "first_seen": "2026-12-22T19:55:55+00:00",
+   "last_seen": "2026-12-22T19:55:55+00:00",
+   "source": "blnjobs",
+   "title": "Municipal Committee MC Duki Jobs 2026",
+   "url": "https://blnjobs.com/municipal-committee-mc-duki-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "3845eabdb0edeeca": {
+   "first_seen": "2026-12-22T19:55:57+00:00",
+   "last_seen": "2026-12-22T19:55:57+00:00",
+   "source": "blnjobs",
+   "title": "Municipal Corporation MC Chaman Jobs 2026",
+   "url": "https://blnjobs.com/municipal-corporation-mc-chaman-jobs-2026-2/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "f6b748663eac02c0": {
+   "first_seen": "2026-12-22T19:56:00+00:00",
+   "last_seen": "2026-12-22T19:56:00+00:00",
+   "source": "blnjobs",
+   "title": "BPSC Jobs 2026 – Advertisement No 10-2026",
+   "url": "https://blnjobs.com/bpsc-jobs-2026-advertisement-no-10-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2987,6 +3057,34 @@
   "cf445219170f5dc0": {
    "source": "blnjobs",
    "title": "SBK Womens University Quetta jobs 2026"
+  },
+  "b05f21f0fe5ec4fa": {
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES AT PLANNING & IMPLEMENTATION WING (HEALTH & POPU"
+  },
+  "2e4ea12030078258": {
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES at Corporate Finance Unit (HEALTH & POPULATION D"
+  },
+  "aae49040c5957f38": {
+   "source": "blnjobs",
+   "title": "Quetta Green Digital Corridor Safe City Jobs 2026"
+  },
+  "ca4e3198d5b25e8c": {
+   "source": "blnjobs",
+   "title": "Union Council Thal Sohbatpur Jobs 2026"
+  },
+  "a3661553c49e4cc9": {
+   "source": "blnjobs",
+   "title": "Municipal Committee MC Duki Jobs 2026"
+  },
+  "5b669710ff93a4e8": {
+   "source": "blnjobs",
+   "title": "Municipal Corporation MC Chaman Jobs 2026"
+  },
+  "d49540900d4bc8a5": {
+   "source": "blnjobs",
+   "title": "BPSC Jobs 2026 – Advertisement No 10-2026"
   }
  }
 }
