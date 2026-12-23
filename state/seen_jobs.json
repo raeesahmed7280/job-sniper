@@ -2257,6 +2257,58 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "dd510baffb4fe20c": {
+   "first_seen": "2026-12-23T19:33:50+00:00",
+   "last_seen": "2026-12-23T19:33:50+00:00",
+   "source": "ots",
+   "title": "Public Sector Entity, Government of Sindh",
+   "url": "https://ots.org.pk/project-view.php?pview=539",
+   "deadline": "2026-12-21",
+   "eligible": false,
+   "notified": false,
+   "filtered": "deadline passed"
+  },
+  "d5be760b71b11692": {
+   "first_seen": "2026-12-23T19:33:50+00:00",
+   "last_seen": "2026-12-23T19:33:50+00:00",
+   "source": "ots",
+   "title": "Pakistan Civil Aviation Authority (PCAA) (SITUATION VACANT NOTICE NO. 06/2026)",
+   "url": "https://ots.org.pk/project-view.php?pview=538",
+   "deadline": "2026-12-21",
+   "eligible": false,
+   "notified": false,
+   "filtered": "deadline passed"
+  },
+  "a5dd54cca934a5a9": {
+   "first_seen": "2026-12-23T19:34:02+00:00",
+   "last_seen": "2026-12-23T19:34:02+00:00",
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES AT Directorate of Centre for Disease Control & Prevention (CDC) Punjab (HEALTH & POPULATION DEPARTMENT)",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDUz",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "514735e470d53936": {
+   "first_seen": "2026-12-23T19:34:05+00:00",
+   "last_seen": "2026-12-23T19:34:05+00:00",
+   "source": "blnjobs",
+   "title": "University of Gwadar UOG Jobs 2026",
+   "url": "https://blnjobs.com/university-of-gwadar-uog-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "8164672137b459e8": {
+   "first_seen": "2026-12-23T19:34:07+00:00",
+   "last_seen": "2026-12-23T19:34:07+00:00",
+   "source": "blnjobs",
+   "title": "Union Council UC Kharan Jobs 2026",
+   "url": "https://blnjobs.com/union-council-uc-kharan-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -3085,6 +3137,26 @@
   "d49540900d4bc8a5": {
    "source": "blnjobs",
    "title": "BPSC Jobs 2026 – Advertisement No 10-2026"
+  },
+  "ecdf60d5a20ac2d0": {
+   "source": "ots",
+   "title": "Public Sector Entity, Government of Sindh"
+  },
+  "685df0c19a488ed1": {
+   "source": "ots",
+   "title": "Pakistan Civil Aviation Authority (PCAA) (SITUATION VACANT NOTICE NO. 06/2026)"
+  },
+  "6bbb8dbc8dfbc33a": {
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES AT Directorate of Centre for Disease Control & P"
+  },
+  "00263530914bdeb5": {
+   "source": "blnjobs",
+   "title": "University of Gwadar UOG Jobs 2026"
+  },
+  "363630624b533c95": {
+   "source": "blnjobs",
+   "title": "Union Council UC Kharan Jobs 2026"
   }
  }
 }
