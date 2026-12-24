@@ -2309,6 +2309,79 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "09e5e0223db45e68": {
+   "first_seen": "2026-12-24T19:35:42+00:00",
+   "last_seen": "2026-12-24T19:35:42+00:00",
+   "source": "blnjobs",
+   "title": "Provincial Ombudsman Secretariat Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/provincial-ombudsman-secretariat-balochistan-jobs-2026-2/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "6830ab5400f4b6b5": {
+   "first_seen": "2026-12-24T19:35:45+00:00",
+   "last_seen": "2026-12-24T19:35:45+00:00",
+   "source": "blnjobs",
+   "title": "Election Commission of Pakistan ECP Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/election-commission-of-pakistan-ecp-balochistan-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "595b24efecb62d6f": {
+   "first_seen": "2026-12-24T19:35:48+00:00",
+   "last_seen": "2026-12-24T19:35:48+00:00",
+   "source": "blnjobs",
+   "title": "NGO Balochistan Jobs 2026",
+   "url": "https://blnjobs.com/ngo-balochistan-jobs-2026-3/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "527a7f1cbbb9dd8f": {
+   "first_seen": "2026-12-24T19:35:57+00:00",
+   "last_seen": "2026-12-24T19:35:57+00:00",
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES at Internal Audit Wing",
+   "url": "https://portal.nts.org.pk/Alldetail/MTAxNDU5",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "5b60f75dcd4a0018": {
+   "first_seen": "2026-12-24T19:36:04+00:00",
+   "last_seen": "2026-12-24T19:36:04+00:00",
+   "source": "blnjobs",
+   "title": "Balochistan Police Constable Jobs 2027",
+   "url": "https://blnjobs.com/balochistan-police-constable-jobs-2027/",
+   "deadline": "2027-01-17",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "1031c569ec27020e": {
+   "first_seen": "2026-12-24T19:36:08+00:00",
+   "last_seen": "2026-12-24T19:36:08+00:00",
+   "source": "blnjobs",
+   "title": "Shaikh Muhammad Bin Zayed Al Nahyan SMBZAN Institute of Cardiology Quetta Jobs 2027",
+   "url": "https://blnjobs.com/shaikh-muhammad-bin-zayed-al-nahyan-smbzan-institute-of-cardiology-quetta-jobs-2027/",
+   "deadline": "2027-01-18",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "7fca3e6d99f9ef38": {
+   "first_seen": "2026-12-24T19:36:11+00:00",
+   "last_seen": "2026-12-24T19:36:11+00:00",
+   "source": "blnjobs",
+   "title": "Health Department Teaching Hospital Sibi Jobs 2026",
+   "url": "https://blnjobs.com/health-department-teaching-hospital-sibi-jobs-2026/",
+   "deadline": "2026-12-31",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -3157,6 +3230,34 @@
   "363630624b533c95": {
    "source": "blnjobs",
    "title": "Union Council UC Kharan Jobs 2026"
+  },
+  "2f1c13f4d39eec33": {
+   "source": "blnjobs",
+   "title": "Provincial Ombudsman Secretariat Balochistan Jobs 2026"
+  },
+  "f12d1794c4aa8fd0": {
+   "source": "blnjobs",
+   "title": "Election Commission of Pakistan ECP Balochistan Jobs 2026"
+  },
+  "fc3c95b1c2a8fef7": {
+   "source": "blnjobs",
+   "title": "NGO Balochistan Jobs 2026"
+  },
+  "40f59e0f693a4eae": {
+   "source": "nts",
+   "title": "Govt of the Punjab Health & Population Department, CAREER OPPORTUNITIES at Internal Audit Wing"
+  },
+  "cebeae5096c8d1ae": {
+   "source": "blnjobs",
+   "title": "Balochistan Police Constable Jobs 2027"
+  },
+  "cea22a54f40c543a": {
+   "source": "blnjobs",
+   "title": "Shaikh Muhammad Bin Zayed Al Nahyan SMBZAN Institute of Cardiology Quetta Jobs 2027"
+  },
+  "cfbaaa10b6485522": {
+   "source": "blnjobs",
+   "title": "Health Department Teaching Hospital Sibi Jobs 2026"
   }
  }
 }
