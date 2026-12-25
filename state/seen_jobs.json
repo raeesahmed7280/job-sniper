@@ -2382,6 +2382,48 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "b30b977a8d2d8b2a": {
+   "first_seen": "2026-12-25T19:19:00+00:00",
+   "last_seen": "2026-12-25T19:19:00+00:00",
+   "source": "blnjobs",
+   "title": "Health Department Lasbela Division Jobs 2027",
+   "url": "https://blnjobs.com/health-department-lasbela-division-jobs-2027/",
+   "deadline": "2027-01-12",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "c85ef2b250359b91": {
+   "first_seen": "2026-12-25T19:19:04+00:00",
+   "last_seen": "2026-12-25T19:19:04+00:00",
+   "source": "blnjobs",
+   "title": "School Education Department District Hub Jobs 2027",
+   "url": "https://blnjobs.com/school-education-department-district-hub-jobs-2027/",
+   "deadline": "2027-01-10",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "9f71f2167e3fc02e": {
+   "first_seen": "2026-12-25T19:19:07+00:00",
+   "last_seen": "2026-12-25T19:19:07+00:00",
+   "source": "blnjobs",
+   "title": "Ayub Buledi Model Higher Secondary School Buleda Kech Jobs 2026",
+   "url": "https://blnjobs.com/ayub-buledi-model-higher-secondary-school-buleda-kech-jobs-2026/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "456e3ede4818dc98": {
+   "first_seen": "2026-12-25T19:19:10+00:00",
+   "last_seen": "2026-12-25T19:19:10+00:00",
+   "source": "blnjobs",
+   "title": "Municipal Corporation MC Khuzdar Jobs 2026",
+   "url": "https://blnjobs.com/municipal-corporation-mc-khuzdar-jobs-2026-2/",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -3258,6 +3300,22 @@
   "cfbaaa10b6485522": {
    "source": "blnjobs",
    "title": "Health Department Teaching Hospital Sibi Jobs 2026"
+  },
+  "cfa22e501218f1a6": {
+   "source": "blnjobs",
+   "title": "Health Department Lasbela Division Jobs 2027"
+  },
+  "cff2aa58364811ae": {
+   "source": "blnjobs",
+   "title": "School Education Department District Hub Jobs 2027"
+  },
+  "f3a460419779962e": {
+   "source": "blnjobs",
+   "title": "Ayub Buledi Model Higher Secondary School Buleda Kech Jobs 2026"
+  },
+  "722e37f13bfab6ed": {
+   "source": "blnjobs",
+   "title": "Municipal Corporation MC Khuzdar Jobs 2026"
   }
  }
 }
