@@ -2424,6 +2424,196 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "c25c827471f95c25": {
+   "first_seen": "2026-12-28T23:18:32+00:00",
+   "last_seen": "2026-12-28T23:18:32+00:00",
+   "source": "njp",
+   "title": "Junior Analyst",
+   "url": "https://njp.gov.pk/jobs/10810",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
+  },
+  "5a8e718b1b005ca5": {
+   "first_seen": "2026-12-28T23:19:03+00:00",
+   "last_seen": "2026-12-28T23:19:03+00:00",
+   "source": "njp",
+   "title": "Manager Internal Audit",
+   "url": "https://njp.gov.pk/jobs/10816",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "fec23019b0d549df": {
+   "first_seen": "2026-12-28T23:19:11+00:00",
+   "last_seen": "2026-12-28T23:19:11+00:00",
+   "source": "njp",
+   "title": "Member Pakistan Digital Authority",
+   "url": "https://njp.gov.pk/jobs/10809",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "e1ee4b3e7ed510f6": {
+   "first_seen": "2026-12-28T23:19:27+00:00",
+   "last_seen": "2026-12-28T23:19:27+00:00",
+   "source": "njp",
+   "title": "Sector Analyst",
+   "url": "https://njp.gov.pk/jobs/10811",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
+  },
+  "31eb78cfbb9c8c12": {
+   "first_seen": "2026-12-28T23:19:58+00:00",
+   "last_seen": "2026-12-28T23:19:58+00:00",
+   "source": "njp",
+   "title": "Senior Sector Analyst",
+   "url": "https://njp.gov.pk/jobs/10812",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "19d25bfa3615e5ef": {
+   "first_seen": "2026-12-28T23:20:07+00:00",
+   "last_seen": "2026-12-28T23:20:07+00:00",
+   "source": "njp",
+   "title": "Sector Lead",
+   "url": "https://njp.gov.pk/jobs/10813",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "0bc2dde15440c5b8": {
+   "first_seen": "2026-12-28T23:20:32+00:00",
+   "last_seen": "2026-12-28T23:20:32+00:00",
+   "source": "njp",
+   "title": "Consultant – Macroeconomic Modelling & Impact Quantification",
+   "url": "https://njp.gov.pk/jobs/10817",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "166522865deb3d87": {
+   "first_seen": "2026-12-28T23:20:42+00:00",
+   "last_seen": "2026-12-28T23:20:42+00:00",
+   "source": "njp",
+   "title": "Sector Lead - Macro Economic",
+   "url": "https://njp.gov.pk/jobs/10830",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "d5114c1578ae7dc1": {
+   "first_seen": "2026-12-28T23:20:49+00:00",
+   "last_seen": "2026-12-28T23:20:49+00:00",
+   "source": "njp",
+   "title": "Director Cloud",
+   "url": "https://njp.gov.pk/jobs/10814",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "da758db48b6c4b3d": {
+   "first_seen": "2026-12-28T23:20:54+00:00",
+   "last_seen": "2026-12-28T23:20:54+00:00",
+   "source": "njp",
+   "title": "Agentic AI Associate",
+   "url": "https://njp.gov.pk/jobs/10815",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "e02d3997c39f85c9": {
+   "first_seen": "2026-12-28T23:21:01+00:00",
+   "last_seen": "2026-12-28T23:21:01+00:00",
+   "source": "njp",
+   "title": "Uraan Coordinator",
+   "url": "https://njp.gov.pk/jobs/10824",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "7e960425cb67e67f": {
+   "first_seen": "2026-12-28T23:21:13+00:00",
+   "last_seen": "2026-12-28T23:21:13+00:00",
+   "source": "njp",
+   "title": "Sector Lead - Exports, Enterprise and Employment",
+   "url": "https://njp.gov.pk/jobs/10825",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "f6966c13bbdaec35": {
+   "first_seen": "2026-12-28T23:21:20+00:00",
+   "last_seen": "2026-12-28T23:21:20+00:00",
+   "source": "njp",
+   "title": "Sector Lead - E-Pakistan and AI",
+   "url": "https://njp.gov.pk/jobs/10826",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "5822a8a2c913f249": {
+   "first_seen": "2026-12-28T23:21:25+00:00",
+   "last_seen": "2026-12-28T23:21:25+00:00",
+   "source": "njp",
+   "title": "Sector Lead - Environment and Climate Change",
+   "url": "https://njp.gov.pk/jobs/10827",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "c581c566814a5d27": {
+   "first_seen": "2026-12-28T23:21:34+00:00",
+   "last_seen": "2026-12-28T23:21:34+00:00",
+   "source": "njp",
+   "title": "Sector Lead - Energy and Infrastructure",
+   "url": "https://njp.gov.pk/jobs/10828",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "9c8f2193d17ce293": {
+   "first_seen": "2026-12-28T23:21:41+00:00",
+   "last_seen": "2026-12-28T23:21:41+00:00",
+   "source": "njp",
+   "title": "Sector Lead - Equity and Empowerment",
+   "url": "https://njp.gov.pk/jobs/10829",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "1b4c5de6a0d9dc6c": {
+   "first_seen": "2026-12-28T23:21:48+00:00",
+   "last_seen": "2026-12-28T23:21:48+00:00",
+   "source": "njp",
+   "title": "Head of Strategic Foresight Unit",
+   "url": "https://njp.gov.pk/jobs/10831",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "503a5be2a5e341dc": {
+   "first_seen": "2026-12-28T23:21:53+00:00",
+   "last_seen": "2026-12-28T23:21:53+00:00",
+   "source": "njp",
+   "title": "Champion of Reforms PPS (9/10)",
+   "url": "https://njp.gov.pk/jobs/10832",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "6227ea654c10527f": {
+   "first_seen": "2026-12-28T23:21:59+00:00",
+   "last_seen": "2026-12-28T23:21:59+00:00",
+   "source": "njp",
+   "title": "Research Associate (PPS 7/8)",
+   "url": "https://njp.gov.pk/jobs/10833",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2466,6 +2656,16 @@
    "source": "njp",
    "title": "Stenotypist",
    "first_seen": "2026-12-12T06:27:56+00:00"
+  },
+  "0310c3251d0b0690": {
+   "source": "njp",
+   "title": "Junior Analyst",
+   "first_seen": "2026-12-28T23:21:59+00:00"
+  },
+  "94ea4c63f85b7d54": {
+   "source": "njp",
+   "title": "Sector Analyst",
+   "first_seen": "2026-12-28T23:21:59+00:00"
   }
  },
  "fingerprints": {
@@ -3316,6 +3516,82 @@
   "722e37f13bfab6ed": {
    "source": "blnjobs",
    "title": "Municipal Corporation MC Khuzdar Jobs 2026"
+  },
+  "5412ba85142c2985": {
+   "source": "njp",
+   "title": "Junior Analyst"
+  },
+  "8abda48411e6aefa": {
+   "source": "njp",
+   "title": "Manager Internal Audit"
+  },
+  "3dadf76d0df714ad": {
+   "source": "njp",
+   "title": "Member Pakistan Digital Authority"
+  },
+  "18ddab86769f6aff": {
+   "source": "njp",
+   "title": "Sector Analyst"
+  },
+  "358b8387b23e3b40": {
+   "source": "njp",
+   "title": "Senior Sector Analyst"
+  },
+  "d1dda8cfa22ee884": {
+   "source": "njp",
+   "title": "Sector Lead"
+  },
+  "3de1d4df190a5a1c": {
+   "source": "njp",
+   "title": "Consultant – Macroeconomic Modelling & Impact Quantification"
+  },
+  "71c93447deec13e0": {
+   "source": "njp",
+   "title": "Sector Lead - Macro Economic"
+  },
+  "5029c28e4e23fddd": {
+   "source": "njp",
+   "title": "Director Cloud"
+  },
+  "95dd3984f5024acf": {
+   "source": "njp",
+   "title": "Agentic AI Associate"
+  },
+  "63d934455fec3b66": {
+   "source": "njp",
+   "title": "Uraan Coordinator"
+  },
+  "75d93cc51eec1360": {
+   "source": "njp",
+   "title": "Sector Lead - Exports, Enterprise and Employment"
+  },
+  "6159340c5ecc91d4": {
+   "source": "njp",
+   "title": "Sector Lead - E-Pakistan and AI"
+  },
+  "6249acc5da6d1370": {
+   "source": "njp",
+   "title": "Sector Lead - Environment and Climate Change"
+  },
+  "71d9b44ddfed1374": {
+   "source": "njp",
+   "title": "Sector Lead - Energy and Infrastructure"
+  },
+  "71d93ccd5fed3340": {
+   "source": "njp",
+   "title": "Sector Lead - Equity and Empowerment"
+  },
+  "7bd9b4475fad93d6": {
+   "source": "njp",
+   "title": "Head of Strategic Foresight Unit"
+  },
+  "c3982227a9b131d4": {
+   "source": "njp",
+   "title": "Champion of Reforms PPS (9/10)"
+  },
+  "4098094450ec5dd9": {
+   "source": "njp",
+   "title": "Research Associate (PPS 7/8)"
   }
  }
 }
