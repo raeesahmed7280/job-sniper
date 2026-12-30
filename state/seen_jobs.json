@@ -2614,6 +2614,86 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "3394655153622fa4": {
+   "first_seen": "2026-12-30T23:37:10+00:00",
+   "last_seen": "2026-12-30T23:37:10+00:00",
+   "source": "njp",
+   "title": "ADVISOR / Information Technology (MP-I Scale)",
+   "url": "https://njp.gov.pk/jobs/10823",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "7240f414502f3cc8": {
+   "first_seen": "2026-12-30T23:37:14+00:00",
+   "last_seen": "2026-12-30T23:37:14+00:00",
+   "source": "njp",
+   "title": "Manager Training & Placements",
+   "url": "https://njp.gov.pk/jobs/10818",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "fc6adc3d4edd28d0": {
+   "first_seen": "2026-12-30T23:37:19+00:00",
+   "last_seen": "2026-12-30T23:37:19+00:00",
+   "source": "njp",
+   "title": "Support Staff",
+   "url": "https://njp.gov.pk/jobs/10819",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "f361413d7e177fc1": {
+   "first_seen": "2026-12-30T23:37:23+00:00",
+   "last_seen": "2026-12-30T23:37:23+00:00",
+   "source": "njp",
+   "title": "Design Support Engineer",
+   "url": "https://njp.gov.pk/jobs/10820",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "510565279209e0a3": {
+   "first_seen": "2026-12-30T23:37:26+00:00",
+   "last_seen": "2026-12-30T23:37:26+00:00",
+   "source": "njp",
+   "title": "Assistant Manager (Training): Digital IC Design & Verification",
+   "url": "https://njp.gov.pk/jobs/10821",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "4d006d7061abd54a": {
+   "first_seen": "2026-12-30T23:37:30+00:00",
+   "last_seen": "2026-12-30T23:37:30+00:00",
+   "source": "njp",
+   "title": "Assistant Manager (Training): Analog & Mixed-Signal IC Design",
+   "url": "https://njp.gov.pk/jobs/10822",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "2966455e03606f65": {
+   "first_seen": "2026-12-30T23:37:37+00:00",
+   "last_seen": "2026-12-30T23:37:37+00:00",
+   "source": "njp",
+   "title": "Data Analyst / Data Visualizer",
+   "url": "https://njp.gov.pk/jobs/10834",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "195cb242f2cf82da": {
+   "first_seen": "2026-12-30T23:37:43+00:00",
+   "last_seen": "2026-12-30T23:37:43+00:00",
+   "source": "njp",
+   "title": "Office Assistant (PPS-05/06)",
+   "url": "https://njp.gov.pk/jobs/10835",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -3592,6 +3672,38 @@
   "4098094450ec5dd9": {
    "source": "njp",
    "title": "Research Associate (PPS 7/8)"
+  },
+  "d8b6f28370295d8c": {
+   "source": "njp",
+   "title": "ADVISOR / Information Technology (MP-I Scale)"
+  },
+  "758bf38f322ed569": {
+   "source": "njp",
+   "title": "Manager Training & Placements"
+  },
+  "d1cb9387942e5cc9": {
+   "source": "njp",
+   "title": "Support Staff"
+  },
+  "509f93cd4416e88f": {
+   "source": "njp",
+   "title": "Design Support Engineer"
+  },
+  "718f92d4b43aecc1": {
+   "source": "njp",
+   "title": "Assistant Manager (Training): Digital IC Design & Verification"
+  },
+  "d55db2842c26eddd": {
+   "source": "njp",
+   "title": "Assistant Manager (Training): Analog & Mixed-Signal IC Design"
+  },
+  "e1893fd1db555958": {
+   "source": "njp",
+   "title": "Data Analyst / Data Visualizer"
+  },
+  "60f9efb04bd49a81": {
+   "source": "njp",
+   "title": "Office Assistant (PPS-05/06)"
   }
  }
 }
