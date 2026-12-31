@@ -2694,6 +2694,86 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "a148734e951e05e6": {
+   "first_seen": "2026-12-31T20:31:43+00:00",
+   "last_seen": "2026-12-31T20:31:43+00:00",
+   "source": "njp",
+   "title": "Driver / Dispatch Rider",
+   "url": "https://njp.gov.pk/jobs/10836",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "1fa983b31b00fd3d": {
+   "first_seen": "2026-12-31T20:31:46+00:00",
+   "last_seen": "2026-12-31T20:31:46+00:00",
+   "source": "njp",
+   "title": "Office Boy",
+   "url": "https://njp.gov.pk/jobs/10837",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "7cb2195b0fcba104": {
+   "first_seen": "2026-12-31T20:31:52+00:00",
+   "last_seen": "2026-12-31T20:31:52+00:00",
+   "source": "njp",
+   "title": "Manager (Marine, Safety, Security, Quality & Environment) - MSSQE",
+   "url": "https://njp.gov.pk/jobs/10838",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "33b690a33bbb88cc": {
+   "first_seen": "2026-12-31T20:31:59+00:00",
+   "last_seen": "2026-12-31T20:31:59+00:00",
+   "source": "njp",
+   "title": "Superintendent Engineer (Tanker)",
+   "url": "https://njp.gov.pk/jobs/10839",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "46f2e8e2135ad443": {
+   "first_seen": "2026-12-31T20:32:05+00:00",
+   "last_seen": "2026-12-31T20:32:05+00:00",
+   "source": "njp",
+   "title": "Manager Feeder Services",
+   "url": "https://njp.gov.pk/jobs/10840",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "1c04003490229c31": {
+   "first_seen": "2026-12-31T20:32:12+00:00",
+   "last_seen": "2026-12-31T20:32:12+00:00",
+   "source": "njp",
+   "title": "Deputy Manager CPP (Tanker) / Chartering",
+   "url": "https://njp.gov.pk/jobs/10841",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "5bd68d831f7a5216": {
+   "first_seen": "2026-12-31T20:32:21+00:00",
+   "last_seen": "2026-12-31T20:32:21+00:00",
+   "source": "njp",
+   "title": "Assistant Manager (Insurance & Claims)",
+   "url": "https://njp.gov.pk/jobs/10842",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "5cd2c8ea0244ffca": {
+   "first_seen": "2026-12-31T20:32:26+00:00",
+   "last_seen": "2026-12-31T20:32:26+00:00",
+   "source": "nadra",
+   "title": "Director (Security Operations Center)",
+   "url": "https://careers.nadra.gov.pk/JobListing/JobDetail?VacancyId=CfDJ8Ngr6qXmB2JIkqcNkUXcnSvd1HhlbJH21aNlP_6NxvRZykd6XYLQMx3njT2GqFs_36v4naBstePygdg6jsDo3rB1OuvtP8fxx4iQihz6ywsQ5ZbwapxH3nkX7Axi4OZElw",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -3704,6 +3784,34 @@
   "60f9efb04bd49a81": {
    "source": "njp",
    "title": "Office Assistant (PPS-05/06)"
+  },
+  "4c193d855e609a71": {
+   "source": "njp",
+   "title": "Driver / Dispatch Rider"
+  },
+  "60f97d0454ac80f0": {
+   "source": "njp",
+   "title": "Office Boy"
+  },
+  "0b8835b3694c5b0e": {
+   "source": "njp",
+   "title": "Manager (Marine, Safety, Security, Quality & Environment) - MSSQE"
+  },
+  "5fa8a5e72f4c4b0d": {
+   "source": "njp",
+   "title": "Superintendent Engineer (Tanker)"
+  },
+  "cfa81da509ee5786": {
+   "source": "njp",
+   "title": "Manager Feeder Services"
+  },
+  "f3016437372fa625": {
+   "source": "njp",
+   "title": "Deputy Manager CPP (Tanker) / Chartering"
+  },
+  "5b80ab5001dc4105": {
+   "source": "njp",
+   "title": "Assistant Manager (Insurance & Claims)"
   }
  }
 }
