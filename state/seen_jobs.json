@@ -2774,6 +2774,119 @@
    "eligible": false,
    "notified": false,
    "method": "llm"
+  },
+  "c7fd103c188636da": {
+   "first_seen": "2027-01-01T20:47:30+00:00",
+   "last_seen": "2027-01-01T20:47:30+00:00",
+   "source": "bpsc",
+   "title": "Advertisement no 12-2026.",
+   "url": "https://bpsc.gob.pk/BPSC/pages?jobs",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
+  },
+  "58561f8b1fe62c8a": {
+   "first_seen": "2027-01-01T20:47:40+00:00",
+   "last_seen": "2027-01-01T20:47:40+00:00",
+   "source": "bpsc",
+   "title": "Advertisement no 13-2026.",
+   "url": "https://bpsc.gob.pk/BPSC/pages?jobs",
+   "eligible": true,
+   "notified": false,
+   "method": "llm"
+  },
+  "7c4d07e89aac1cb1": {
+   "first_seen": "2027-01-01T20:47:51+00:00",
+   "last_seen": "2027-01-01T20:47:51+00:00",
+   "source": "njp",
+   "title": "Assistant",
+   "url": "https://njp.gov.pk/jobs/10852",
+   "scale": "BPS-15",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "988582cab83e5bd3": {
+   "first_seen": "2027-01-01T20:47:58+00:00",
+   "last_seen": "2027-01-01T20:47:58+00:00",
+   "source": "njp",
+   "title": "Statistical Assistant",
+   "url": "https://njp.gov.pk/jobs/10853",
+   "scale": "BPS-15",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "bfbf5dd48574b83c": {
+   "first_seen": "2027-01-01T20:48:15+00:00",
+   "last_seen": "2027-01-01T20:48:15+00:00",
+   "source": "njp",
+   "title": "Steno Typist",
+   "url": "https://njp.gov.pk/jobs/10854",
+   "scale": "BPS-14",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "d17c8ec689a3e107": {
+   "first_seen": "2027-01-01T20:48:20+00:00",
+   "last_seen": "2027-01-01T20:48:20+00:00",
+   "source": "njp",
+   "title": "Accounts / Audit Specialist",
+   "url": "https://njp.gov.pk/jobs/10860",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "36aa19733eeca312": {
+   "first_seen": "2027-01-01T20:48:32+00:00",
+   "last_seen": "2027-01-01T20:48:32+00:00",
+   "source": "njp",
+   "title": "Assistant (Accounts/ Audit)",
+   "url": "https://njp.gov.pk/jobs/10861",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "cfce91584280a379": {
+   "first_seen": "2027-01-01T20:49:04+00:00",
+   "last_seen": "2027-01-01T20:49:04+00:00",
+   "source": "njp",
+   "title": "Assistant (Finance & Banking)",
+   "url": "https://njp.gov.pk/jobs/10862",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "f202975cbd4a1df1": {
+   "first_seen": "2027-01-01T20:49:15+00:00",
+   "last_seen": "2027-01-01T20:49:15+00:00",
+   "source": "njp",
+   "title": "Sr. Manager/ Contracts (MP-III)",
+   "url": "https://njp.gov.pk/jobs/10843",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "9ce765fc008d0fc9": {
+   "first_seen": "2027-01-01T20:49:33+00:00",
+   "last_seen": "2027-01-01T20:49:33+00:00",
+   "source": "njp",
+   "title": "Assistant Manager Internal Audit",
+   "url": "https://njp.gov.pk/jobs/10844",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
+  },
+  "cddc4b49e1f73b89": {
+   "first_seen": "2027-01-01T20:49:39+00:00",
+   "last_seen": "2027-01-01T20:49:39+00:00",
+   "source": "njp",
+   "title": "Chief Executive Officer, SMEDA",
+   "url": "https://njp.gov.pk/jobs/10868",
+   "eligible": false,
+   "notified": false,
+   "method": "llm"
   }
  },
  "posts": {
@@ -2826,6 +2939,31 @@
    "source": "njp",
    "title": "Sector Analyst",
    "first_seen": "2026-12-28T23:21:59+00:00"
+  },
+  "517bf8fa85f26682": {
+   "source": "bpsc",
+   "title": "Accountant",
+   "first_seen": "2027-01-01T20:49:39+00:00"
+  },
+  "098c2c5dad614c4f": {
+   "source": "bpsc",
+   "title": "Accountant",
+   "first_seen": "2027-01-01T20:49:39+00:00"
+  },
+  "c6c1c442080830b3": {
+   "source": "bpsc",
+   "title": "Assistant Director",
+   "first_seen": "2027-01-01T20:49:39+00:00"
+  },
+  "3df46181d2de0369": {
+   "source": "bpsc",
+   "title": "Assistant Director",
+   "first_seen": "2027-01-01T20:49:39+00:00"
+  },
+  "1f2de8526bf2eb55": {
+   "source": "bpsc",
+   "title": "Assistant Director",
+   "first_seen": "2027-01-01T20:49:39+00:00"
   }
  },
  "fingerprints": {
@@ -3812,6 +3950,50 @@
   "5b80ab5001dc4105": {
    "source": "njp",
    "title": "Assistant Manager (Insurance & Claims)"
+  },
+  "161b6452989afe4c": {
+   "source": "bpsc",
+   "title": "Advertisement no 12-2026."
+  },
+  "52192c428832be4d": {
+   "source": "bpsc",
+   "title": "Advertisement no 13-2026."
+  },
+  "5d30108120c801fc": {
+   "source": "njp",
+   "title": "Assistant"
+  },
+  "1c1093e128c8f1f0": {
+   "source": "njp",
+   "title": "Statistical Assistant"
+  },
+  "0d7c9ea76aac727d": {
+   "source": "njp",
+   "title": "Steno Typist"
+  },
+  "6a9f1e98fc729d9f": {
+   "source": "njp",
+   "title": "Accounts / Audit Specialist"
+  },
+  "7abf8c48ed3f9d0a": {
+   "source": "njp",
+   "title": "Assistant (Accounts/ Audit)"
+  },
+  "7ebf8ec0cc33197a": {
+   "source": "njp",
+   "title": "Assistant (Finance & Banking)"
+  },
+  "da2c5f4953d64125": {
+   "source": "njp",
+   "title": "Sr. Manager/ Contracts (MP-III)"
+  },
+  "d8b5a364565957cb": {
+   "source": "njp",
+   "title": "Assistant Manager Internal Audit"
+  },
+  "87118280a92ce489": {
+   "source": "njp",
+   "title": "Chief Executive Officer, SMEDA"
   }
  }
 }
